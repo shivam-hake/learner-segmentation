@@ -1,4 +1,4 @@
-# EdTech Learner Segmentation
+# Learner Segmentation
 
 Groups the students of an online course company into behaviour-based **personas** with K-Means clustering (unsupervised learning). The project checks that the groups are reliable, tests them on unseen students, and suggests a business action for each persona.
 
