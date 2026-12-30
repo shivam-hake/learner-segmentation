@@ -1,0 +1,34 @@
+Column,Your_ref,Values / range,Notes
+Enrollment_ID,ID,E00001–E14000,Unique row ID (one student in one course). Added so each row has a key.
+Course,c1,Data Science / Data Analyst / Machine Learning / Web Development / Digital Marketing,
+Student_ID,c2,230–3450,"3,221 students; most take 4–5 courses, so IDs repeat"
+Enrollment_Date,c3,2025-06-15 to 2026-04-10,
+Completion_Date,c4,2025-06-15 to 2026-04-10,Blank unless Completion_Status = Completed; always after Enrollment_Date
+Highest_Education,c5,Graduation / Post Graduation / Working Professional,Same for all rows of a student
+Watched_Hours,c6,0–20,Rises with Course_Progress_Pct and the course's content length
+Course_Fee,c7,"Web Dev 9,999 · Data Analyst 14,999 · ML 19,999 · Data Science 24,999 · Digital Marketing 29,999","Rupees, fixed per course"
+Discount_Pct,c8,"0–60, steps of 5",
+Amount_Paid,c9,Rupees,= Course_Fee × (1 − Discount_Pct/100)
+Payment_Mode,c10,UPI / Card / EMI / Net banking,EMI is rare for small amounts
+Batch_Type,c11,Live / Recorded / Hybrid,
+Age,c12,20–45,Same for all rows of a student
+Gender,c13,Male / Female / Other,
+City_Tier,c14,Tier 1 / Tier 2 / Tier 3,
+Years_of_Experience,c15,0–15,Mostly 0 for Graduation / Post Graduation
+Lead_Source,c16,Instagram / YouTube / LinkedIn / Google Ads / Referral / College tie-up,College tie-up only for non-working students
+Course_Progress_Pct,c17,0–100,100 when Completed
+Num_Logins,c18,1–150,
+Avg_Session_Min,c19,5–90,Logins × session time always covers Watched_Hours
+Live_Sessions_Attended,c20,0–24,0 for Recorded batches; Hybrid max 12
+Assignments_Submitted,c21,0–10,
+Quiz_Avg_Score,c22,0–100,Blank if progress below 5% (no quiz taken)
+Doubts_Raised,c23,0–30,
+Days_Since_Last_Login,c24,0–300,Counted back from 2026-04-10
+Device,c25,Mobile / Laptop,Same for all rows of a student
+Completion_Status,c26,Completed / In progress / Dropped,Dropped = inactive 21+ days before 2026-04-10
+Certificate_Issued,c27,Yes / No,Yes only if Completed and Capstone_Score ≥ 40
+Capstone_Score,c28,0–100,Blank if progress below 85% (capstone not reached)
+Course_Rating,c29,1–5,Blank if the student didn't rate; low-progress students rate less often
+Placement_Status,c30,Placed / Interviewing / Not placed / Not looking,One status per student; working professionals mostly Not looking
+Refund_Requested,c31,Yes / No,Only possible below 30% progress
+Bought_Another_Course,c32,Yes / No,Yes if the student enrolled in another course later
